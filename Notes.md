@@ -57,5 +57,5 @@ General Idea: Hipster themed vinyl store
 * Global state -> Redux
 * Local state -> Local State
 
-Workflow
+* Workflow
 Static => Backend => Interactivity
