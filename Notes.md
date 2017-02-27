@@ -9,6 +9,7 @@ General Idea: Hipster themed vinyl store
 * Models
   * Product
     * Name
+    * Rating? (Calculated getter)
     * Price
     * Description
     * Primary Category
@@ -20,5 +21,38 @@ General Idea: Hipster themed vinyl store
   * Record
     * ProductId
     * Artist
+    * Release Date
+    * Other Metadata to add later
+    * Genres (CSV)
+  * Equipment
+    * ProductId
+  * Reviews
+    * UserId
+    * Rating
+    * Comment
+    * Approved?
+  * User
+    * username
+    * isAdmin
+    * hash
+    * email
+    * facebookId
+    * googleId
+  * Address
+    * userId (Optional)
+    * Name
+    * Street1
+    * Street2
+    * City
+    * State
+    * Zip
+  * Purchase
+    * AddressId
+    * Status
+  * PurchaseItem
+    * PurchaseId
+    * ProductId
+    * Quantity
+* localstorage or cookies for for the cart
 * Global state -> Redux
 * Local state -> Local State
