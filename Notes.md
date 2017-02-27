@@ -56,3 +56,5 @@ General Idea: Hipster themed vinyl store
 * localstorage or cookies for for the cart
 * Global state -> Redux
 * Local state -> Local State
+
+Static => Backend => Interactivity
