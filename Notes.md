@@ -59,3 +59,5 @@ General Idea: Hipster themed vinyl store
 
 * Workflow
 Static => Backend => Interactivity
+
+https://awwapp.com/b/u0qerws8l/
