@@ -14,7 +14,7 @@ General Idea: Hipster themed vinyl store
     * Description
     * Primary Category
     * Sub Category
-    * Weight
+    * Weight // Moved weight field to Equipment Model
   * Service
     * ProductId
     * Processing Time
@@ -26,6 +26,7 @@ General Idea: Hipster themed vinyl store
     * Genres (CSV)
   * Equipment
     * ProductId
+    * Weight 
   * Reviews
     * UserId
     * Rating
