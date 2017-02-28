@@ -47,10 +47,10 @@ General Idea: Hipster themed vinyl store
     * City
     * State
     * Zip
-  * Purchase
+  * Purchase // changed to Order
     * AddressId
     * Status
-  * PurchaseItem
+  * PurchaseItem // changed to orderItem
     * PurchaseId
     * ProductId
     * Quantity
